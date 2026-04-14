@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Atualizar Usuário - Fake News</title>
+    <link rel="stylesheet" href="../assets/css/estilo.css">
+</head>
+<body>
+    <header>
+        <div class="logo"><img src="../assets/imagens/logo.png" alt="Logo" width="150"></div>
+        <nav><ul><li><a href="dashboard.html">Voltar ao Dashboard</a></li></ul></nav>
+    </header>
+    <main>
+        <h1>Editar Usuário</h1>
+        <form action="usuarios_listar.html">
+            <div class="form-group"><label>Nome Completo:</label><input type="text" value="João Leitor" required></div>
+            <div class="form-group"><label>E-mail:</label><input type="email" value="joao@email.com" required></div>
+            <div class="form-group"><label>Nova Senha (opcional):</label><input type="password"></div>
+            <div class="form-group">
+                <label>Perfil Associado:</label>
+                <select required><option value="1" selected>Leitor</option><option value="2">Autor</option></select>
+            </div>
+            <button type="submit" class="btn-submit" style="background-color: #f39c12;">Atualizar Dados</button>
+            <p style="text-align: center; margin-top: 10px;"><a href="usuarios_listar.html">Cancelar</a></p>
+        </form>
+    </main>
+</body>
+</html>

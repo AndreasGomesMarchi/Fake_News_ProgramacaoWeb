@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Editar Notícia - Fake News</title>
+    <link rel="stylesheet" href="../assets/css/estilo.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="../assets/imagens/logo.png" alt="Logo Fake News" width="150">
+        </div>
+        <nav>
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="minhas_noticias.html">Minhas Notícias</a></li>
+                <li><a href="meu_perfil.html">Meu Perfil</a></li>
+                <li><a href="../index.html">Sair</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Editar Notícia</h1>
+        
+        <form action="minhas_noticias.html" method="POST" style="max-width: 800px;">
+            <div class="form-group">
+                <label for="titulo">Título da Notícia:</label>
+                <input type="text" id="titulo" name="titulo" value="Título da Notícia Fictícia 1" required>
+            </div>
+            
+            <div style="display: flex; gap: 20px;">
+                <div class="form-group" style="flex: 1;">
+                    <label for="uf">UF:</label>
+                    <select id="uf" name="uf" required>
+                        <option value="SP" selected>São Paulo (SP)</option>
+                        <option value="RJ">Rio de Janeiro (RJ)</option>
+                    </select>
+                </div>
+                <div class="form-group" style="flex: 1;">
+                    <label for="cidade">Cidade:</label>
+                    <select id="cidade" name="cidade" required>
+                        <option value="1" selected>São Paulo</option>
+                        <option value="2">Campinas</option>
+                    </select>
+                </div>
+                <div class="form-group" style="flex: 1;">
+                    <label for="tag">Tag Principal:</label>
+                    <input type="text" id="tag" name="tag" value="Política" required>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="texto">Corpo da Notícia:</label>
+                <textarea id="texto" name="texto" rows="10" required>O texto original da notícia apareceria preenchido aqui para o autor poder fazer suas correções e adições de conteúdo.</textarea>
+            </div>
+            
+            <button type="submit" class="btn-submit" style="background-color: #f39c12;">Salvar Alterações</button>
+            <p style="text-align: center; margin-top: 15px;">
+                <a href="minhas_noticias.html">Cancelar</a>
+            </p>
+        </form>
+    </main>
+</body>
+</html>

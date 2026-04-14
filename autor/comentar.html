@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comentar - Fake News</title>
+    <link rel="stylesheet" href="../assets/css/estilo.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="../assets/imagens/logo.png" alt="Logo Fake News" width="150">
+        </div>
+        <nav>
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="minhas_noticias.html">Minhas Notícias</a></li>
+                <li><a href="meu_perfil.html">Meu Perfil</a></li>
+                <li><a href="../index.html">Sair</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Deixe seu Comentário como Autor</h1>
+        <p style="text-align: center; margin-bottom: 20px;">Você está comentando na notícia: <strong>"Título da Notícia Impactante"</strong></p>
+
+        <form action="../publico/detalhe_noticia.html" method="POST">
+            <div class="form-group">
+                <label for="comentario">Escreva seu comentário abaixo:</label>
+                <textarea id="comentario" name="comentario" rows="6" placeholder="Participe da discussão..." required></textarea>
+            </div>
+            <button type="submit" class="btn-submit">Publicar Comentário</button>
+            <p style="text-align: center; margin-top: 15px;">
+                <a href="../publico/detalhe_noticia.html">Cancelar e voltar para a notícia</a>
+            </p>
+        </form>
+    </main>
+</body>
+</html>

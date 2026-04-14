@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Listar Cidades - Fake News</title>
+    <link rel="stylesheet" href="../assets/css/estilo.css">
+</head>
+<body>
+    <header>
+        <nav><ul><li><a href="dashboard.html">Voltar ao Dashboard</a></li></ul></nav>
+    </header>
+    <main>
+        <div style="display: flex; justify-content: space-between; align-items: center;">
+            <h1>Listar Cidades</h1>
+            <a href="cidades_criar.html" class="btn-submit" style="width: auto; text-decoration: none;">+ Nova Cidade</a>
+        </div>
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Nome</th>
+                    <th>UF ID</th>
+                    <th>Ações</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>São Paulo</td>
+                    <td>25 (SP)</td>
+                    <td>
+                        <a href="cidades_exibir.html" class="btn-acao btn-exibir">Exibir</a>
+                        <a href="cidades_atualizar.html" class="btn-acao btn-editar">Editar</a>
+                        <a href="cidades_apagar.html" class="btn-acao btn-apagar">Apagar</a>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </main>
+</body>
+</html>

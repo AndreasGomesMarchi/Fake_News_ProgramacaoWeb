@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Listar Tags - Fake News</title>
+    <link rel="stylesheet" href="../assets/css/estilo.css">
+</head>
+<body>
+    <header>
+        <div class="logo"><img src="../assets/imagens/logo.png" alt="Logo Fake News" width="150"></div>
+        <nav><ul><li><a href="dashboard.html">Voltar ao Dashboard</a></li></ul></nav>
+    </header>
+    <main>
+        <div style="display: flex; justify-content: space-between; align-items: center;">
+            <h1>Listar Tags</h1>
+            <a href="tags_criar.html" class="btn-submit" style="width: auto; text-decoration: none;">+ Nova Tag</a>
+        </div>
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Nome da Tag</th>
+                    <th>Ações</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>Tecnologia</td>
+                    <td>
+                        <a href="tags_exibir.html" class="btn-acao btn-exibir">Exibir</a>
+                        <a href="tags_atualizar.html" class="btn-acao btn-editar">Editar</a>
+                        <a href="tags_apagar.html" class="btn-acao btn-apagar">Apagar</a>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </main>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Editar Qualquer Notícia - Fake News</title>
+    <link rel="stylesheet" href="../assets/css/estilo.css">
+</head>
+<body>
+    <header>
+        <div class="logo"><img src="../assets/imagens/logo.png" alt="Logo Fake News" width="150"></div>
+        <nav>
+            <ul>
+                <li><a href="painel.html">Voltar ao Painel</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Modo Revisão: Editar Notícia</h1>
+        <p style="color: #7f8c8d; margin-bottom: 20px;">Editando a matéria do autor: <strong>Carlos Redator</strong></p>
+        
+        <form action="painel.html" method="POST" style="max-width: 800px;">
+            <div class="form-group">
+                <label for="titulo">Título da Notícia (Revisado):</label>
+                <input type="text" id="titulo" name="titulo" value="Título da Notícia Fictícia 1" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="tag">Tag Principal:</label>
+                <input type="text" id="tag" name="tag" value="Política" required>
+            </div>
+
+            <div class="form-group">
+                <label for="texto">Corpo da Notícia (Correções do Editor):</label>
+                <textarea id="texto" name="texto" rows="10" required>Aqui fica o texto original do autor. O editor pode corrigir erros ortográficos ou adequar a matéria à linha editorial do portal antes de salvar.</textarea>
+            </div>
+            
+            <button type="submit" class="btn-submit" style="background-color: #f39c12;">Salvar Correções</button>
+            <p style="text-align: center; margin-top: 15px;">
+                <a href="painel.html">Cancelar e voltar</a>
+            </p>
+        </form>
+    </main>
+</body>
+</html>

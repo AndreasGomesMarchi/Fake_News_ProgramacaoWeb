@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Listar Notícias - Fake News</title>
+    <link rel="stylesheet" href="../assets/css/estilo.css">
+</head>
+<body>
+    <header>
+        <div class="logo"><img src="../assets/imagens/logo.png" alt="Logo" width="150"></div>
+        <nav><ul><li><a href="dashboard.html">Voltar ao Dashboard</a></li></ul></nav>
+    </header>
+    <main>
+        <div style="display: flex; justify-content: space-between; align-items: center;">
+            <h1>Listar Todas as Notícias</h1>
+            <a href="noticias_criar.html" class="btn-submit" style="width: auto; text-decoration: none;">+ Nova Notícia</a>
+        </div>
+        <table>
+            <thead><tr><th>ID</th><th>Título</th><th>Data de Criação</th><th>Cidade ID</th><th>Ações</th></tr></thead>
+            <tbody>
+                <tr>
+                    <td>1</td><td>Título da Notícia Fictícia 1</td><td>12/04/2026</td><td>1</td>
+                    <td>
+                        <a href="noticias_exibir.html" class="btn-acao btn-exibir">Exibir</a>
+                        <a href="noticias_atualizar.html" class="btn-acao btn-editar">Editar</a>
+                        <a href="noticias_apagar.html" class="btn-acao btn-apagar">Apagar</a>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </main>
+</body>
+</html>

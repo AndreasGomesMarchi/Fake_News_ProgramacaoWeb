@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Atualizar Notícia - Fake News</title>
+    <link rel="stylesheet" href="../assets/css/estilo.css">
+</head>
+<body>
+    <header>
+        <div class="logo"><img src="../assets/imagens/logo.png" alt="Logo" width="150"></div>
+        <nav><ul><li><a href="dashboard.html">Voltar ao Dashboard</a></li></ul></nav>
+    </header>
+    <main>
+        <h1>Editar Notícia (Admin)</h1>
+        <form action="noticias_listar.html">
+            <div class="form-group"><label>Título:</label><input type="text" value="Título da Notícia Fictícia 1" required></div>
+            <div class="form-group"><label>Texto:</label><textarea rows="5" required>Conteúdo da notícia...</textarea></div>
+            <div class="form-group"><label>ID da Cidade:</label><input type="number" value="1" required></div>
+            <button type="submit" class="btn-submit" style="background-color: #f39c12;">Atualizar Dados</button>
+            <p style="text-align: center; margin-top: 10px;"><a href="noticias_listar.html">Cancelar</a></p>
+        </form>
+    </main>
+</body>
+</html>
